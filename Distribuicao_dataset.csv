@@ -1,0 +1,6 @@
+classe,Treinamento,Validação,Teste,Total
+glioma,974,173,254,1401
+meningioma,1129,198,306,1633
+no_tumor,907,160,140,1207
+pituitary,1231,219,300,1750
+Total,4241,750,1000,5991

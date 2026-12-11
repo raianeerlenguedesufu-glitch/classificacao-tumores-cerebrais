@@ -1,0 +1,10 @@
+Etapa,modelo,semente,n_parametros,epoca_escolhida,limiar
+Etapa 1,ConvNeXt-Atto,0,3375804,29.0,
+Etapa 1,ConvNeXt-Atto,1,3375804,21.0,
+Etapa 1,ConvNeXt-Atto,2,3375804,28.0,
+Etapa 2,SegFormer-B0,0,3714401,,0.5
+Etapa 2,SegFormer-B0,1,3714401,,0.5
+Etapa 2,SegFormer-B0,2,3714401,,0.5
+Etapa 3,ConvNeXt-Atto,0,3375804,9.0,
+Etapa 3,ConvNeXt-Atto,1,3375804,28.0,
+Etapa 3,ConvNeXt-Atto,2,3375804,47.0,

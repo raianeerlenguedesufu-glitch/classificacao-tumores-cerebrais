@@ -1,0 +1,6 @@
+classe,axial,coronal,sagital,Total
+glioma,479,511,411,1401
+meningioma,558,512,563,1633
+no_tumor,404,358,445,1207
+pituitary,548,595,607,1750
+Total,1989,1976,2026,5991
